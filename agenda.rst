@@ -190,8 +190,8 @@ As we run out of time for each section, you may need to complete the material se
   * - 0930-1000
     - Jupyter Lab
     - Bridget
-    - NEON data API in Python 
-    - `Introduction to NEON Data API in Python <https://www.neonscience.org/neon-api-01-introduction-requests>`_  
+    - Working with NEON AOP data in Python 
+    - `Introduction to NEON Data in Python using Jupyter Labs <https://github.com/bridgethass/CyverseNEON>`_  
   * - 1000-1010
     - Break
     - 
