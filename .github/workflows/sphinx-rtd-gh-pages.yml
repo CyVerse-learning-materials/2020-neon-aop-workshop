@@ -45,7 +45,7 @@ jobs:
         GIT_URL: https://github.com/${{ github.repository }}.git
         GIT_TAG: ${{ env.GIT_TAG }}
         VERSION: ${{ env.VERSION }}
-        REQUIREMENTS: requirements-build.txt
+        REQUIREMENTS: minimal_requirements.txt
         LANGUAGE: ${{ env.LANGUAGE }}
         RTD_HTML_SINGLE: false
         RTD_HTML_EXT: false      
